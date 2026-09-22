@@ -9,3 +9,4 @@ My personal fork of [tree-sitter-julia](https://github.com/tree-sitter/tree-sitt
 * Remove `juxtaposition_expression` since it makes `matrix_expression` unable to work.
 * Replace `"outer"` with `identifier` in `for_binding` to mimic soft keywords for recovery.
 * Fix `:function` quote expression bug.
+* Add `imaginary_expression` for complex numbers.

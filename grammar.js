@@ -233,6 +233,7 @@ module.exports = grammar({
       $.compound_assignment_expression,
       $.macrocall_expression,
       $.arrow_function_expression,
+      $.imaginary_expression,
       $.ternary_expression,
       $.operator,
       $.integer_literal,
@@ -828,6 +829,11 @@ module.exports = grammar({
       ),
       '->',
       $._bracket_form,
+    )),
+
+    imaginary_expression: $ => prec.left(seq(
+      $.integer_literal,
+      token.immediate('im'),
     )),
 
     compound_assignment_expression: $ => prec.right(PREC.assign, seq(

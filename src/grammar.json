@@ -236,6 +236,10 @@
         },
         {
           "type": "SYMBOL",
+          "name": "imaginary_expression"
+        },
+        {
+          "type": "SYMBOL",
           "name": "ternary_expression"
         },
         {
@@ -3565,6 +3569,26 @@
           {
             "type": "SYMBOL",
             "name": "_bracket_form"
+          }
+        ]
+      }
+    },
+    "imaginary_expression": {
+      "type": "PREC_LEFT",
+      "value": 0,
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "SYMBOL",
+            "name": "integer_literal"
+          },
+          {
+            "type": "IMMEDIATE_TOKEN",
+            "content": {
+              "type": "STRING",
+              "value": "im"
+            }
           }
         ]
       }
