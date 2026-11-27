@@ -2723,6 +2723,22 @@
                 "value": "function"
               },
               {
+                "type": "STRING",
+                "value": "macro"
+              },
+              {
+                "type": "STRING",
+                "value": "if"
+              },
+              {
+                "type": "STRING",
+                "value": "for"
+              },
+              {
+                "type": "STRING",
+                "value": "begin"
+              },
+              {
                 "type": "SYMBOL",
                 "name": "integer_literal"
               },

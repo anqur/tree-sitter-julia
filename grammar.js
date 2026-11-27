@@ -709,6 +709,10 @@ module.exports = grammar({
       ':',
       choice(
         "function",
+        "macro",
+        "if",
+        "for",
+        "begin",
         $.integer_literal,
         $.float_literal,
         $._string,
